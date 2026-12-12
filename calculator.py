@@ -4,9 +4,9 @@ import matplotlib.pyplot as plt
 
 def baseBellCurveFunctionGenerration (peakTemperature, graphSpreadValue, notedDowntemperature):
     '''
-    notedDowntemperature: The temperature that is noted in the guidebook as "heat to this temperature". 
+    notedDowntemperature: The temperature in K that is noted in the guidebook as "heat to this temperature". 
         During my experiments with Redline Base it was 340K. BUT, Redline's recipe only states to mix the components. Peak purity was reached at 299.5K. If there is no noted temperature, try inputting 300K *shrugs*
-    peaktemperature: Is calculated from the other function. Temperature at which 100% purity is achieved.
+    peaktemperature: Is calculated from the other function. Temperature in K at which 100% purity is achieved.
     graphSpreadValue: Guesswork value. 13.6 is close enough, though the actual number should be, I guess, somewhere around 13.5-13.7.
     '''
 
@@ -22,7 +22,7 @@ def baseBellCurveFunctionGenerration (peakTemperature, graphSpreadValue, notedDo
 def calculatePeakTemperature (experimentalPurity, experimentalTemp, graphSpreadValue):
     '''
     experimentalPurity: The purity of the experimental result. Value between 0 and 1. 
-    experimentalTemp: The temperature at which the components were heated up to, before adding the final one. 
+    experimentalTemp: The temperature in K at which the components were heated up to, before adding the final one. 
 
 
     Formula for the bell curve:
@@ -55,8 +55,8 @@ def processExperimentalData (experimentalPurity, experimentalTemp, notedDowntemp
     It is highly likely that one of the produced graphs will not be a normal distribution. Disregard that one. Only the normally distributed one is real.
     
     experimentalPurity: The purity of the experimental result. Value between 0 and 1. 
-    experimentalTemp: The temperature at which the components were heated up to, before adding the final one. 
-    notedDowntemperature: The temperature that is noted in the guidebook as "heat to this temperature". 
+    experimentalTemp: The temperature in K at which the components were heated up to, before adding the final one. 
+    notedDowntemperature: The temperature in K that is noted in the guidebook as "heat to this temperature". 
             During my experiments with Redline Base it was 340K. BUT, Redline's recipe only states to mix the components. Peak purity was reached at 299.5K. If there is no noted temperature, try inputting 300K *shrugs*
     graphSpreadValue: Guesswork value. 13.6 is close enough, though the actual number should be, I guess, somewhere around 13.5-13.7.
     '''
